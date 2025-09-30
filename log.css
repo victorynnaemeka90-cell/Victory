@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppin,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 500;
+    font-style: normal;
+    min-height: 100vh;
+    background: linear-gradient(135deg,  blue, gold );
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem ;
+
+}
+img {
+    border-radius: 100%;
+}
+.profile {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.card {
+    background-color: whitesmoke;
+    padding:2.5rem;
+    width: 300px;
+    border-radius: 15px;
+    /* box-shadow: black 20px solid; */
+}
+
+.input-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-icon{
+    flex: 1;
+    position: relative;
+}
+
+.input-icon input {
+    width: 80%;
+    padding: 5px 0px 8px 22px;
+    border-width: 1px;
+    border-radius: 5px;
+    color: blue solid;
+    outline: none;
+   
+}
+
+.fa-lock  {
+    position: absolute;
+     top: 50%;
+    transform: translate(5px,-50%);
+}
